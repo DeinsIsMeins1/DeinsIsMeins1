@@ -10,14 +10,14 @@
 
 ```javascript
 const ahumada = {
-  code: [Javascript, Typescript, HTML, CSS, Angular, Python, Java, .Net, C#],
-  tools: [React, Ionic],
+  code: ['Javascript', 'Typescript', 'HTML', 'CSS', 'Angular', 'Python', 'Java', '.Net', 'C#'],
+  tools: ['React', 'Ionic'],
   cloud: {
     provider: 'AWS',
     services: ['Redshift', 'Lambda', 'Step Functions']
   },
-  specialties: [ETL processes, Data Migration, Data Reconciliation, Business Intelligence],
- challenge: "Optimizing data workflows and infrastructure automation"
+  specialties: ['ETL processes, Data Migration, Data Reconciliation, Business Intelligence'],
+ challenge: 'Optimizing data workflows and infrastructure automation'
 }
 ```
 
